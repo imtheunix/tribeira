@@ -1,0 +1,3 @@
+[
+  {"word": "idle", "payload": {"type": "agent-turn-complete", "turn-id": "CODEX-TURN-SENTINEL", "input-messages": ["CODEX-PROMPT-SENTINEL"], "last-assistant-message": "CODEX-OUTPUT-SENTINEL"}}
+]

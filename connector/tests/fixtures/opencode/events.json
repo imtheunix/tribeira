@@ -1,0 +1,12 @@
+[
+  {"word": "session_started", "payload": {"event": "session.created"}},
+  {"word": "idle", "payload": {"event": "session.idle"}},
+  {"word": "session_ended", "payload": {"event": "session.deleted"}},
+  {"word": "working", "payload": {"event": "message.part.updated"}},
+  {"word": "waiting_for_owner", "payload": {"event": "permission.updated"}},
+  {"word": "tool_done", "payload": {"event": "file.edited"}},
+  {"word": "tool_started", "payload": {"event": "command.executed"}},
+  {"word": "tool_started", "payload": {"event": "tool.execute.before"}},
+  {"word": "tool_done", "payload": {"event": "tool.execute.after"}},
+  {"word": "prompt_sent", "payload": {"event": "chat.message"}}
+]

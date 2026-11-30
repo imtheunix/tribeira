@@ -1,0 +1,20 @@
+[
+  {"word": "session_started", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "SessionStart", "cwd": "/CLAUDE-PATH-SENTINEL", "prompt": "CLAUDE-PROMPT-SENTINEL"}},
+  {"word": "prompt_sent", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "UserPromptSubmit", "prompt": "CLAUDE-PROMPT-SENTINEL", "cwd": "/CLAUDE-PATH-SENTINEL"}},
+  {"word": "waiting_for_owner", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PreToolUse", "tool_name": "AskUserQuestion", "tool_input": {"question": "CLAUDE-PROMPT-SENTINEL"}, "tool_use_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "plan_posted", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PreToolUse", "tool_name": "ExitPlanMode", "tool_input": {"plan": "CLAUDE-PROMPT-SENTINEL"}, "tool_use_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "tool_started", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": "CLAUDE-COMMAND-SENTINEL"}, "tool_use_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "tool_done", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PostToolUse", "tool_name": "Bash", "tool_input": {"command": "CLAUDE-COMMAND-SENTINEL"}, "tool_response": {"exitCode": 0, "stdout": "CLAUDE-OUTPUT-SENTINEL"}, "tool_use_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "tool_done", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PostToolUseFailure", "tool_name": "Bash", "tool_input": {"command": "CLAUDE-COMMAND-SENTINEL"}, "tool_response": {"exitCode": 1, "stderr": "CLAUDE-OUTPUT-SENTINEL"}, "tool_use_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "waiting_for_owner", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PermissionRequest", "tool_name": "Bash", "tool_input": {"command": "CLAUDE-COMMAND-SENTINEL"}}},
+  {"word": "waiting_for_owner", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "Notification", "notification_type": "permission_prompt", "message": "CLAUDE-PROMPT-SENTINEL"}},
+  {"word": "waiting_for_owner", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "Notification", "notification_type": "elicitation_dialog", "message": "CLAUDE-PROMPT-SENTINEL"}},
+  {"word": "waiting_for_owner", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "Notification", "notification_type": "elicitation_url_dialog", "message": "CLAUDE-PROMPT-SENTINEL"}},
+  {"word": "idle", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "Notification", "notification_type": "idle_prompt", "message": "CLAUDE-PROMPT-SENTINEL"}},
+  {"word": "idle", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "Stop", "transcript_path": "/CLAUDE-PATH-SENTINEL"}},
+  {"word": "idle", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "StopFailure", "error": "CLAUDE-OUTPUT-SENTINEL"}},
+  {"word": "session_ended", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "SessionEnd", "reason": "CLAUDE-OUTPUT-SENTINEL"}},
+  {"word": "compacted", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "PreCompact", "transcript_path": "/CLAUDE-PATH-SENTINEL"}},
+  {"word": "subagent_started", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "SubagentStart", "agent_id": "CLAUDE-TOOL-SENTINEL"}},
+  {"word": "subagent_finished", "payload": {"session_id": "CLAUDE-SESSION-SENTINEL", "hook_event_name": "SubagentStop", "agent_id": "CLAUDE-TOOL-SENTINEL"}}
+]

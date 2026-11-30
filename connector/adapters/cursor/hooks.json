@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "beforeSubmitPrompt": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "afterAgentThought": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "afterAgentResponse": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "beforeShellExecution": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "afterShellExecution": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "beforeMCPExecution": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "afterMCPExecution": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "beforeReadFile": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "afterFileEdit": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "stop": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ],
+    "sessionEnd": [
+      {"command": "\"__TRIBEIRA_LAUNCHER__\" hook --adapter cursor"}
+    ]
+  }
+}

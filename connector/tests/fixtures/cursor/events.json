@@ -1,0 +1,14 @@
+[
+  {"word": "session_started", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "sessionStart", "workspace_roots": ["/CURSOR-PATH-SENTINEL"]}},
+  {"word": "prompt_sent", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "beforeSubmitPrompt", "prompt": "CURSOR-PROMPT-SENTINEL"}},
+  {"word": "working", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "afterAgentThought", "text": "CURSOR-OUTPUT-SENTINEL"}},
+  {"word": "working", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "afterAgentResponse", "text": "CURSOR-OUTPUT-SENTINEL"}},
+  {"word": "tool_started", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "beforeShellExecution", "command": "CURSOR-COMMAND-SENTINEL"}},
+  {"word": "tool_done", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "afterShellExecution", "command": "CURSOR-COMMAND-SENTINEL", "output": "CURSOR-OUTPUT-SENTINEL"}},
+  {"word": "tool_started", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "beforeMCPExecution", "arguments": "CURSOR-PROMPT-SENTINEL"}},
+  {"word": "tool_done", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "afterMCPExecution", "output": "CURSOR-OUTPUT-SENTINEL"}},
+  {"word": "tool_started", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "beforeReadFile", "file_path": "/CURSOR-PATH-SENTINEL"}},
+  {"word": "tool_done", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "afterFileEdit", "file_path": "/CURSOR-PATH-SENTINEL", "diff": "CURSOR-OUTPUT-SENTINEL"}},
+  {"word": "idle", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "stop"}},
+  {"word": "session_ended", "payload": {"conversation_id": "CURSOR-SESSION-SENTINEL", "hook_event_name": "sessionEnd"}}
+]
